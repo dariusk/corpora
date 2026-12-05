@@ -28,7 +28,7 @@ jobs:
       - name: JSON lint
         shell: bash
         run: |
-          grunt
+          npx grunt
 
       - name: Check for duplicate values
         shell: bash
