@@ -1,0 +1,1328 @@
+{
+  "description": "Divinatory meanings of the 78 tarot cards (upright and reversed), the rules for repeated cards in a spread, and the ten positions of the Celtic Cross, from A. E. Waite's The Pictorial Key to the Tarot (1910, public domain).",
+  "source": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot; structured version: https://github.com/siteboss777-lgtm/pictorial-key-to-the-tarot (doi:10.5281/zenodo.24793391)",
+  "cards": [
+    {
+      "name": "The Fool",
+      "arcana": "major",
+      "number": 0,
+      "upright": "Folly, mania, extravagance, intoxication, delirium, frenzy, bewrayment.",
+      "reversed": "Negligence, absence, distribution, carelessness, apathy, nullity, vanity."
+    },
+    {
+      "name": "The Magician",
+      "arcana": "major",
+      "number": 1,
+      "upright": "Skill, diplomacy, address, subtlety; sickness, pain, loss, disaster, snares of enemies; self-confidence, will; the Querent, if male.",
+      "reversed": "Physician, Magus, mental disease, disgrace, disquiet."
+    },
+    {
+      "name": "The High Priestess",
+      "arcana": "major",
+      "number": 2,
+      "upright": "Secrets, mystery, the future as yet unrevealed; the woman who interests the Querent, if male; the Querent herself, if female; silence, tenacity; mystery, wisdom, science.",
+      "reversed": "Passion, moral or physical ardour, conceit, surface knowledge."
+    },
+    {
+      "name": "The Empress",
+      "arcana": "major",
+      "number": 3,
+      "upright": "Fruitfulness, action, initiative, length of days; the unknown, clandestine; also difficulty, doubt, ignorance.",
+      "reversed": "Light, truth, the unravelling of involved matters, public rejoicings; according to another reading, vacillation."
+    },
+    {
+      "name": "The Emperor",
+      "arcana": "major",
+      "number": 4,
+      "upright": "Stability, power, protection, realization; a great person; aid, reason, conviction; also authority and will.",
+      "reversed": "Benevolence, compassion, credit; also confusion to enemies, obstruction, immaturity."
+    },
+    {
+      "name": "The Hierophant",
+      "arcana": "major",
+      "number": 5,
+      "upright": "Marriage, alliance, captivity, servitude; by another account, mercy and goodness; inspiration; the man to whom the Querent has recourse.",
+      "reversed": "Society, good understanding, concord, over-kindness, weakness."
+    },
+    {
+      "name": "The Lovers",
+      "arcana": "major",
+      "number": 6,
+      "upright": "Attraction, love, beauty, trials overcome.",
+      "reversed": "Failure, foolish designs. Another account speaks of marriage frustrated and contrarieties of all kinds."
+    },
+    {
+      "name": "The Chariot",
+      "arcana": "major",
+      "number": 7,
+      "upright": "Succour, providence; also war, triumph, presumption, vengeance, trouble.",
+      "reversed": "Riot, quarrel, dispute, litigation, defeat."
+    },
+    {
+      "name": "Strength, or Fortitude",
+      "arcana": "major",
+      "number": 8,
+      "upright": "Power, energy, action, courage, magnanimity; also complete success and honours.",
+      "reversed": "Despotism, abuse of power, weakness, discord, sometimes even disgrace."
+    },
+    {
+      "name": "The Hermit",
+      "arcana": "major",
+      "number": 9,
+      "upright": "Prudence, circumspection; also and especially treason, dissimulation, roguery, corruption.",
+      "reversed": "Concealment, disguise, policy, fear, unreasoned caution."
+    },
+    {
+      "name": "Wheel of Fortune",
+      "arcana": "major",
+      "number": 10,
+      "upright": "Destiny, fortune, success, elevation, luck, felicity.",
+      "reversed": "Increase, abundance, superfluity."
+    },
+    {
+      "name": "Justice",
+      "arcana": "major",
+      "number": 11,
+      "upright": "Equity, rightness, probity, executive; triumph of the deserving side in law.",
+      "reversed": "Law in all its departments, legal complications, bigotry, bias, excessive severity."
+    },
+    {
+      "name": "The Hanged Man",
+      "arcana": "major",
+      "number": 12,
+      "upright": "Wisdom, circumspection, discernment, trials, sacrifice, intuition, divination, prophecy.",
+      "reversed": "Selfishness, the crowd, body politic."
+    },
+    {
+      "name": "Death",
+      "arcana": "major",
+      "number": 13,
+      "upright": "End, mortality, destruction, corruption; also, for a man, the loss of a benefactor; for a woman, many contrarieties; for a maid, failure of marriage projects.",
+      "reversed": "Inertia, sleep, lethargy, petrifaction, somnambulism; hope destroyed."
+    },
+    {
+      "name": "Temperance",
+      "arcana": "major",
+      "number": 14,
+      "upright": "Economy, moderation, frugality, management, accommodation.",
+      "reversed": "Things connected with churches, religions, sects, the priesthood, sometimes even the priest who will marry the Querent; also disunion, unfortunate combinations, competing interests."
+    },
+    {
+      "name": "The Devil",
+      "arcana": "major",
+      "number": 15,
+      "upright": "Ravage, violence, vehemence, extraordinary efforts, force, fatality; that which is predestined but is not for this reason evil.",
+      "reversed": "Evil fatality, weakness, pettiness, blindness."
+    },
+    {
+      "name": "The Tower",
+      "arcana": "major",
+      "number": 16,
+      "upright": "Misery, distress, indigence, adversity, calamity, disgrace, deception, ruin. It is a card in particular of unforeseen catastrophe.",
+      "reversed": "According to one account, the same in a lesser degree; also oppression, imprisonment, tyranny."
+    },
+    {
+      "name": "The Star",
+      "arcana": "major",
+      "number": 17,
+      "upright": "Loss, theft, privation, abandonment; another reading says—hope and bright prospects,",
+      "reversed": "Arrogance, haughtiness, impotence."
+    },
+    {
+      "name": "The Moon",
+      "arcana": "major",
+      "number": 18,
+      "upright": "Hidden enemies, danger, calumny, darkness, terror, deception, occult forces, error.",
+      "reversed": "Instability, inconstancy, silence, lesser degrees of deception and error."
+    },
+    {
+      "name": "The Sun",
+      "arcana": "major",
+      "number": 19,
+      "upright": "Material happiness, fortunate marriage, contentment.",
+      "reversed": "The same in a lesser sense."
+    },
+    {
+      "name": "The Last Judgment",
+      "arcana": "major",
+      "number": 20,
+      "upright": "Change of position, renewal, outcome. Another account specifies total loss though lawsuit.",
+      "reversed": "Weakness, pusillanimity, simplicity; also deliberation, decision, sentence."
+    },
+    {
+      "name": "The World",
+      "arcana": "major",
+      "number": 21,
+      "upright": "Assured success, recompense, voyage, route, emigration, flight, change of place.",
+      "reversed": "Inertia, fixity, stagnation, permanence."
+    },
+    {
+      "name": "Ace of Wands",
+      "arcana": "minor",
+      "number": 1,
+      "suit": "Wands",
+      "rank": "Ace",
+      "upright": "Creation, invention, enterprise, the powers which result in these; principle, beginning, source; birth, family, origin, and in a sense the virility which is behind them; the starting point of enterprises; according to another account, money, fortune, inheritance.",
+      "reversed": "Fall, decadence, ruin, perdition, to perish; also a certain clouded joy.",
+      "additional_upright": "Calamities of all kinds.",
+      "additional_reversed": "A sign of birth."
+    },
+    {
+      "name": "Two of Wands",
+      "arcana": "minor",
+      "number": 2,
+      "suit": "Wands",
+      "rank": "Two",
+      "upright": "Between the alternative readings there is no marriage possible; on the one hand, riches, fortune, magnificence; on the other, physical suffering, disease, chagrin, sadness, mortification. The design gives one suggestion; here is a lord overlooking his dominion and alternately contemplating a globe; it looks like the malady, the mortification, the sadness of Alexander amidst the grandeur of this world's wealth.",
+      "reversed": "Surprise, wonder, enchantment, emotion, trouble, fear.",
+      "additional_upright": "A young lady may expect trivial disappointments."
+    },
+    {
+      "name": "Three of Wands",
+      "arcana": "minor",
+      "number": 3,
+      "suit": "Wands",
+      "rank": "Three",
+      "upright": "He symbolizes established strength, enterprise, effort, trade, commerce, discovery; those are his ships, bearing his merchandise, which are sailing over the sea. The card also signifies able co-operation in business, as if the successful merchant prince were looking from his side towards yours with a view to help you.",
+      "reversed": "The end of troubles, suspension or cessation of adversity, toil and disappointment.",
+      "additional_upright": "A very good card; collaboration will favour enterprise."
+    },
+    {
+      "name": "Four of Wands",
+      "arcana": "minor",
+      "number": 4,
+      "suit": "Wands",
+      "rank": "Four",
+      "upright": "They are for once almost on the surface—country life, haven of refuge, a species of domestic harvest-home, repose, concord, harmony, prosperity, peace, and the perfected work of these.",
+      "reversed": "The meaning remains unaltered; it is prosperity, increase, felicity, beauty, embellishment.",
+      "additional_upright": "Unexpected good fortune.",
+      "additional_reversed": "A married woman will have beautiful children."
+    },
+    {
+      "name": "Five of Wands",
+      "arcana": "minor",
+      "number": 5,
+      "suit": "Wands",
+      "rank": "Five",
+      "upright": "Imitation, as, for example, sham fight, but also the strenuous competition and struggle of the search after riches and fortune. In this sense it connects with the battle of life. Hence some attributions say that it is a card of gold, gain, opulence.",
+      "reversed": "Litigation, disputes, trickery, contradiction.",
+      "additional_upright": "Success in financial speculation.",
+      "additional_reversed": "Quarrels may be turned to advantage."
+    },
+    {
+      "name": "Six of Wands",
+      "arcana": "minor",
+      "number": 6,
+      "suit": "Wands",
+      "rank": "Six",
+      "upright": "The card has been so designed that it can cover several significations; on the surface, it is a victor triumphing, but it is also great news, such as might be carried in state by the King's courier; it is expectation crowned with its own desire, the crown of hope, and so forth.",
+      "reversed": "Apprehension, fear, as of a victorious enemy at the gate; treachery, disloyalty, as of gates being opened to the enemy; also indefinite delay.",
+      "additional_upright": "Servants may lose the confidence of their masters; a young lady may be betrayed by a friend.",
+      "additional_reversed": "Fulfilment of deferred hope."
+    },
+    {
+      "name": "Seven of Wands",
+      "arcana": "minor",
+      "number": 7,
+      "suit": "Wands",
+      "rank": "Seven",
+      "upright": "It is a card of valour, for, on the surface, six are attacking one, who has, however, the vantage position. On the intellectual plane, it signifies discussion, wordy strife; in business—negotiations, war of trade, barter, competition. It is further a card of success, for the combatant is on the top and his enemies may be unable to reach him.",
+      "reversed": "Perplexity, embarrassments, anxiety. It is also a caution against indecision.",
+      "additional_upright": "A dark child."
+    },
+    {
+      "name": "Eight of Wands",
+      "arcana": "minor",
+      "number": 8,
+      "suit": "Wands",
+      "rank": "Eight",
+      "upright": "Activity in undertakings, the path of such activity, swiftness, as that of an express messenger; great haste, great hope, speed towards an end which promises assured felicity; generally, that which is on the move; also the arrows of love.",
+      "reversed": "Arrows of jealousy, internal dispute, stingings of conscience, quarrels; and domestic disputes for persons who are married.",
+      "additional_upright": "Domestic disputes for a married person."
+    },
+    {
+      "name": "Nine of Wands",
+      "arcana": "minor",
+      "number": 9,
+      "suit": "Wands",
+      "rank": "Nine",
+      "upright": "The card signifies strength in opposition. If attacked, the person will meet an onslaught boldly; and his build shews that he may prove a formidable antagonist. With this main significance there are all its possible adjuncts—delay, suspension, adjournment.",
+      "reversed": "Obstacles, adversity, calamity.",
+      "additional_upright": "Generally speaking, a bad card."
+    },
+    {
+      "name": "Ten of Wands",
+      "arcana": "minor",
+      "number": 10,
+      "suit": "Wands",
+      "rank": "Ten",
+      "upright": "A card of many significances, and some of the readings cannot be harmonized. I set aside that which connects it with honour and good faith. The chief meaning is oppression simply, but it is also fortune, gain, any kind of success, and then it is the oppression of these things. It is also a card of false-seeming, disguise, perfidy. The place which the figure is approaching may suffer from the rods that he carries. Success is stultified if the Nine of Swords follows, and if it is a question of a lawsuit, there will be certain loss.",
+      "reversed": "Contrarieties, difficulties, intrigues, and their analogies.",
+      "additional_upright": "Difficulties and contradictions, if near a good card."
+    },
+    {
+      "name": "Page of Wands",
+      "arcana": "minor",
+      "number": 11,
+      "suit": "Wands",
+      "rank": "Page",
+      "upright": "Dark young man, faithful, a lover, an envoy, a postman. Beside a man, he will bear favourable testimony concerning him. A dangerous rival, if followed by the Page of Cups. Has the chief qualities of his suit. He may signify family intelligence.",
+      "reversed": "Anecdotes, announcements, evil news. Also indecision and the instability which accompanies it.",
+      "additional_upright": "Young man of family in search of young lady.",
+      "additional_reversed": "Bad news."
+    },
+    {
+      "name": "Knight of Wands",
+      "arcana": "minor",
+      "number": 12,
+      "suit": "Wands",
+      "rank": "Knight",
+      "upright": "Departure, absence, flight, emigration. A dark young man, friendly. Change of residence.",
+      "reversed": "Rupture, division, interruption, discord.",
+      "additional_upright": "A bad card; according to some readings, alienation.",
+      "additional_reversed": "For a woman, marriage, but probably frustrated."
+    },
+    {
+      "name": "Queen of Wands",
+      "arcana": "minor",
+      "number": 13,
+      "suit": "Wands",
+      "rank": "Queen",
+      "upright": "A dark woman, countrywoman, friendly, chaste, loving, honourable. If the card beside her signifies a man, she is well disposed towards him; if a woman, she is interested in the Querent. Also, love of money, or a certain success in business.",
+      "reversed": "Good, economical, obliging, serviceable. Signifies also—but in certain positions and in the neighbourhood of other cards tending in such directions—opposition, jealousy, even deceit and infidelity.",
+      "additional_upright": "A good harvest, which may be taken in several senses.",
+      "additional_reversed": "Good-will towards the Querent, but without the opportunity to exercise it."
+    },
+    {
+      "name": "King of Wands",
+      "arcana": "minor",
+      "number": 14,
+      "suit": "Wands",
+      "rank": "King",
+      "upright": "Dark man, friendly, countryman, generally married, honest and conscientious. The card always signifies honesty, and may mean news concerning an unexpected heritage to fall in before very long.",
+      "reversed": "Good, but severe; austere, yet tolerant.",
+      "additional_upright": "Generally favourable; may signify a good marriage.",
+      "additional_reversed": "Advice that should be followed."
+    },
+    {
+      "name": "Ace of Cups",
+      "arcana": "minor",
+      "number": 1,
+      "suit": "Cups",
+      "rank": "Ace",
+      "upright": "House of the true heart, joy, content, abode, nourishment, abundance, fertility; Holy Table, felicity hereof.",
+      "reversed": "House of the false heart, mutation, instability, revolution.",
+      "additional_upright": "Inflexible will, unalterable law.",
+      "additional_reversed": "Unexpected change of position."
+    },
+    {
+      "name": "Two of Cups",
+      "arcana": "minor",
+      "number": 2,
+      "suit": "Cups",
+      "rank": "Two",
+      "upright": "Love, passion, friendship, affinity, union, concord, sympathy, the interrelation of the sexes, and—as a suggestion apart from all offices of divination—that desire which is not in Nature, but by which Nature is sanctified.",
+      "reversed": "",
+      "additional_upright": "Favourable in things of pleasure and business, as well as love; also wealth and honour.",
+      "additional_reversed": "Passion."
+    },
+    {
+      "name": "Three of Cups",
+      "arcana": "minor",
+      "number": 3,
+      "suit": "Cups",
+      "rank": "Three",
+      "upright": "The conclusion of any matter in plenty, perfection and merriment; happy issue, victory, fulfilment, solace, healing.",
+      "reversed": "Expedition, dispatch, achievement, end. It signifies also the side of excess in physical enjoyment, and the pleasures of the senses.",
+      "additional_upright": "Unexpected advancement for military man.",
+      "additional_reversed": "Consolation, cure. end of the business."
+    },
+    {
+      "name": "Four of Cups",
+      "arcana": "minor",
+      "number": 4,
+      "suit": "Cups",
+      "rank": "Four",
+      "upright": "Weariness, disgust, aversion, imaginary vexations, as if the wine of this world had caused satiety only; another wine, as if a fairy gift, is now offered the wastrel, but he sees no consolation therein. This is also a card of blended pleasure.",
+      "reversed": "Novelty, presage, new instruction, new relations.",
+      "additional_upright": "Contrarieties.",
+      "additional_reversed": "Presentiment."
+    },
+    {
+      "name": "Five of Cups",
+      "arcana": "minor",
+      "number": 5,
+      "suit": "Cups",
+      "rank": "Five",
+      "upright": "It is a card of loss, but something remains over; three have been taken, but two are left; it is a card of inheritance, patrimony, transmission, but not corresponding to expectations; with some interpreters it is a card of marriage, but not without bitterness or frustration.",
+      "reversed": "News, alliances, affinity, consanguinity, ancestry, return, false projects.",
+      "additional_upright": "Generally favourable; a happy marriage; also patrimony, legacies, gifts, success in enterprise.",
+      "additional_reversed": "Return of some relative who has not been seen for long."
+    },
+    {
+      "name": "Six of Cups",
+      "arcana": "minor",
+      "number": 6,
+      "suit": "Cups",
+      "rank": "Six",
+      "upright": "A card of the past and of memories, looking back, as—for example—on childhood; happiness, enjoyment, but coming rather from the past; things that have vanished. Another reading reverses this, giving new relations, new knowledge, new environment, and then the children are disporting in an unfamiliar precinct.",
+      "reversed": "The future, renewal, that which will come to pass presently.",
+      "additional_upright": "Pleasant memories.",
+      "additional_reversed": "Inheritance to fall in quickly."
+    },
+    {
+      "name": "Seven of Cups",
+      "arcana": "minor",
+      "number": 7,
+      "suit": "Cups",
+      "rank": "Seven",
+      "upright": "Fairy favours, images of reflection, sentiment, imagination, things seen in the glass of contemplation; some attainment in these degrees, but nothing permanent or substantial is suggested.",
+      "reversed": "Desire, will, determination, project.",
+      "additional_upright": "Fair child; idea, design, resolve, movement.",
+      "additional_reversed": "Success, if accompanied by the Three of Cups."
+    },
+    {
+      "name": "Eight of Cups",
+      "arcana": "minor",
+      "number": 8,
+      "suit": "Cups",
+      "rank": "Eight",
+      "upright": "The card speaks for itself on the surface, but other readings are entirely antithetical—giving joy, mildness, timidity, honour, modesty. In practice, it is usually found that the card shews the decline of a matter, or that a matter which has been thought to be important is really of slight consequence—either for good or evil.",
+      "reversed": "Great joy, happiness, feasting.",
+      "additional_upright": "Marriage with a fair woman.",
+      "additional_reversed": "Perfect satisfaction."
+    },
+    {
+      "name": "Nine of Cups",
+      "arcana": "minor",
+      "number": 9,
+      "suit": "Cups",
+      "rank": "Nine",
+      "upright": "Concord, contentment, physical bien-être; also victory, success, advantage; satisfaction for the Querent or person for whom the consultation is made.",
+      "reversed": "Truth, loyalty, liberty; but the readings vary and include mistakes, imperfections, etc.",
+      "additional_upright": "Of good augury for military men.",
+      "additional_reversed": "Good business."
+    },
+    {
+      "name": "Ten of Cups",
+      "arcana": "minor",
+      "number": 10,
+      "suit": "Cups",
+      "rank": "Ten",
+      "upright": "Contentment, repose of the entire heart; the perfection of that state; also perfection of human love and friendship; if with several picture-cards, a person who is taking charge of the Querent's interests; also the town, village or country inhabited by the Querent.",
+      "reversed": "Repose of the false heart, indignation, violence.",
+      "additional_upright": "For a male Querent, a good marriage and one beyond his expectations.",
+      "additional_reversed": "Sorrow; also a serious quarrel."
+    },
+    {
+      "name": "Page of Cups",
+      "arcana": "minor",
+      "number": 11,
+      "suit": "Cups",
+      "rank": "Page",
+      "upright": "Fair young man, one impelled to render service and with whom the Querent will be connected; a studious youth; news, message; application, reflection, meditation; also these things directed to business.",
+      "reversed": "Taste, inclination, attachment, seduction, deception, artifice.",
+      "additional_upright": "Good augury; also a young man who is unfortunate in love.",
+      "additional_reversed": "Obstacles of all kinds."
+    },
+    {
+      "name": "Knight of Cups",
+      "arcana": "minor",
+      "number": 12,
+      "suit": "Cups",
+      "rank": "Knight",
+      "upright": "Arrival, approach—sometimes that of a messenger; advances, proposition, demeanour, invitation, incitement.",
+      "reversed": "Trickery, artifice, subtlety, swindling, duplicity, fraud.",
+      "additional_upright": "A visit from a friend, who will bring unexpected money to the Querent.",
+      "additional_reversed": "Irregularity."
+    },
+    {
+      "name": "Queen of Cups",
+      "arcana": "minor",
+      "number": 13,
+      "suit": "Cups",
+      "rank": "Queen",
+      "upright": "Good, fair woman; honest, devoted woman, who will do service to the Querent; loving intelligence, and hence the gift of vision; success, happiness, pleasure; also wisdom, virtue; a perfect spouse and a good mother.",
+      "reversed": "The accounts vary; good woman; otherwise, distinguished woman but one not to be trusted; perverse woman; vice, dishonour, depravity.",
+      "additional_upright": "Sometimes denotes a woman of equivocal character.",
+      "additional_reversed": "A rich marriage for a man and a distinguished one for a woman."
+    },
+    {
+      "name": "King of Cups",
+      "arcana": "minor",
+      "number": 14,
+      "suit": "Cups",
+      "rank": "King",
+      "upright": "Fair man, man of business, law, or divinity; responsible, disposed to oblige the Querent; also equity, art and science, including those who profess science, law and art; creative intelligence.",
+      "reversed": "Dishonest, double-dealing man; roguery, exaction, injustice, vice, scandal, pillage, considerable loss.",
+      "additional_upright": "Beware of ill-will on the part of a man of position, and of hypocrisy pretending to help.",
+      "additional_reversed": "Loss."
+    },
+    {
+      "name": "Ace of Swords",
+      "arcana": "minor",
+      "number": 1,
+      "suit": "Swords",
+      "rank": "Ace",
+      "upright": "Triumph, the excessive degree in everything, conquest, triumph of force. It is a card of great force, in love as well as in hatred. The crown may carry a much higher significance than comes usually within the sphere of fortune-telling.",
+      "reversed": "The same, but the results are disastrous; another account says—conception, childbirth, augmentation, multiplicity.",
+      "additional_upright": "Great prosperity or great misery.",
+      "additional_reversed": "Marriage broken off, for a woman, through her own imprudence."
+    },
+    {
+      "name": "Two of Swords",
+      "arcana": "minor",
+      "number": 2,
+      "suit": "Swords",
+      "rank": "Two",
+      "upright": "Conformity and the equipoise which it suggests, courage, friendship, concord in a state of arms; another reading gives tenderness, affection, intimacy. The suggestion of harmony and other favourable readings must be considered in a qualified manner, as Swords generally are not symbolical of beneficent forces in human affairs.",
+      "reversed": "Imposture, falsehood, duplicity, disloyalty.",
+      "additional_upright": "Gifts for a lady, influential protection for a man in search of help.",
+      "additional_reversed": "Dealings with rogues."
+    },
+    {
+      "name": "Three of Swords",
+      "arcana": "minor",
+      "number": 3,
+      "suit": "Swords",
+      "rank": "Three",
+      "upright": "Removal, absence, delay, division, rupture, dispersion, and all that the design signifies naturally, being too simple and obvious to call for specific enumeration.",
+      "reversed": "Mental alienation, error, loss, distraction, disorder, confusion.",
+      "additional_upright": "For a woman, the flight of her lover.",
+      "additional_reversed": "A meeting with one whom the Querent has compromised; also a nun."
+    },
+    {
+      "name": "Four of Swords",
+      "arcana": "minor",
+      "number": 4,
+      "suit": "Swords",
+      "rank": "Four",
+      "upright": "Vigilance, retreat, solitude, hermit's repose, exile, tomb and coffin. It is these last that have suggested the design.",
+      "reversed": "Wise administration, circumspection, economy, avarice, precaution, testament.",
+      "additional_upright": "A bad card, but if reversed a qualified success may be expected by wise administration of affairs.",
+      "additional_reversed": "A certain success following wise administration."
+    },
+    {
+      "name": "Five of Swords",
+      "arcana": "minor",
+      "number": 5,
+      "suit": "Swords",
+      "rank": "Five",
+      "upright": "Degradation, destruction, revocation, infamy, dishonour, loss, with the variants and analogues of these.",
+      "reversed": "The same; burial and obsequies.",
+      "additional_upright": "An attack on the fortune of the Querent.",
+      "additional_reversed": "A sign of sorrow and mourning."
+    },
+    {
+      "name": "Six of Swords",
+      "arcana": "minor",
+      "number": 6,
+      "suit": "Swords",
+      "rank": "Six",
+      "upright": "Journey by water, route, way, envoy, commissionary, expedient.",
+      "reversed": "Declaration, confession, publicity; one account says that it is a proposal of love.",
+      "additional_upright": "The voyage will be pleasant.",
+      "additional_reversed": "Unfavourable issue of lawsuit."
+    },
+    {
+      "name": "Seven of Swords",
+      "arcana": "minor",
+      "number": 7,
+      "suit": "Swords",
+      "rank": "Seven",
+      "upright": "Design, attempt, wish, hope, confidence; also quarrelling, a plan that may fail, annoyance. The design is uncertain in its import, because the significations are widely at variance with each other.",
+      "reversed": "Good advice, counsel, instruction, slander, babbling.",
+      "additional_upright": "Dark girl; a good card; it promises a country life after a competence has been secured.",
+      "additional_reversed": "Good advice, probably neglected."
+    },
+    {
+      "name": "Eight of Swords",
+      "arcana": "minor",
+      "number": 8,
+      "suit": "Swords",
+      "rank": "Eight",
+      "upright": "Bad news, violent chagrin, crisis, censure, power in trammels, conflict, calumny; also sickness.",
+      "reversed": "Disquiet, difficulty, opposition, accident, treachery; what is unforeseen; fatality.",
+      "additional_upright": "For a woman, scandal spread in her respect.",
+      "additional_reversed": "Departure of a relative."
+    },
+    {
+      "name": "Nine of Swords",
+      "arcana": "minor",
+      "number": 9,
+      "suit": "Swords",
+      "rank": "Nine",
+      "upright": "Death, failure, miscarriage, delay, deception, disappointment, despair.",
+      "reversed": "Imprisonment, suspicion, doubt, reasonable fear, shame.",
+      "additional_upright": "An ecclesiastic, a priest; generally, a card of bad omen.",
+      "additional_reversed": "Good ground for suspicion against a doubtful person."
+    },
+    {
+      "name": "Ten of Swords",
+      "arcana": "minor",
+      "number": 10,
+      "suit": "Swords",
+      "rank": "Ten",
+      "upright": "Whatsoever is intimated by the design; also pain, affliction, tears, sadness, desolation. It is not especially a card of violent death.",
+      "reversed": "Advantage, profit, success, favour, but none of these are permanent; also power and authority.",
+      "additional_upright": "Followed by Ace and King, imprisonment; for girl or wife, treason on the part of friends.",
+      "additional_reversed": "Victory and consequent fortune for a soldier in war."
+    },
+    {
+      "name": "Page of Swords",
+      "arcana": "minor",
+      "number": 11,
+      "suit": "Swords",
+      "rank": "Page",
+      "upright": "Authority, overseeing, secret service, vigilance, spying, examination, and the qualities thereto belonging.",
+      "reversed": "More evil side of these qualities; what is unforeseen, unprepared state; sickness is also intimated.",
+      "additional_upright": "An indiscreet person will pry into the Querent's secrets.",
+      "additional_reversed": "Astonishing news."
+    },
+    {
+      "name": "Knight of Swords",
+      "arcana": "minor",
+      "number": 12,
+      "suit": "Swords",
+      "rank": "Knight",
+      "upright": "Skill, bravery, capacity, defence, address, enmity, wrath, war, destruction, opposition, resistance, ruin. There is therefore a sense in which the card signifies death, but it carries this meaning only in its proximity to other cards of fatality.",
+      "reversed": "Imprudence, incapacity, extravagance.",
+      "additional_upright": "A soldier, man of arms, satellite, stipendiary; heroic action predicted for soldier.",
+      "additional_reversed": "Dispute with an imbecile person; for a woman, struggle with a rival, who will be conquered."
+    },
+    {
+      "name": "Queen of Swords",
+      "arcana": "minor",
+      "number": 13,
+      "suit": "Swords",
+      "rank": "Queen",
+      "upright": "Widowhood, female sadness and embarrassment, absence, sterility, mourning, privation, separation.",
+      "reversed": "Malice, bigotry, artifice, prudery, bale, deceit.",
+      "additional_upright": "A widow.",
+      "additional_reversed": "A bad woman, with ill-will towards the Querent."
+    },
+    {
+      "name": "King of Swords",
+      "arcana": "minor",
+      "number": 14,
+      "suit": "Swords",
+      "rank": "King",
+      "upright": "Whatsoever arises out of the idea of judgment and all its connexions—power, command, authority, militant intelligence, law, offices of the crown, and so forth.",
+      "reversed": "Cruelty, perversity, barbarity, perfidy, evil intention.",
+      "additional_upright": "A lawyer, senator, doctor.",
+      "additional_reversed": "A bad man; also a caution to put an end to a ruinous lawsuit."
+    },
+    {
+      "name": "Ace of Pentacles",
+      "arcana": "minor",
+      "number": 1,
+      "suit": "Pentacles",
+      "rank": "Ace",
+      "upright": "Perfect contentment, felicity, ecstasy; also speedy intelligence; gold.",
+      "reversed": "The evil side of wealth, bad intelligence; also great riches. In any case it shews prosperity, comfortable material conditions, but whether these are of advantage to the possessor will depend on whether the card is reversed or not.",
+      "additional_upright": "The most favourable of all cards.",
+      "additional_reversed": "A share in the finding of treasure."
+    },
+    {
+      "name": "Two of Pentacles",
+      "arcana": "minor",
+      "number": 2,
+      "suit": "Pentacles",
+      "rank": "Two",
+      "upright": "On the one hand it is represented as a card of gaiety, recreation and its connexions, which is the subject of the design; but it is read also as news and messages in writing, as obstacles, agitation, trouble, embroilment.",
+      "reversed": "Enforced gaiety, simulated enjoyment, literal sense, handwriting, composition, letters of exchange.",
+      "additional_upright": "Troubles are more imaginary than real.",
+      "additional_reversed": "Bad omen, ignorance, injustice."
+    },
+    {
+      "name": "Three of Pentacles",
+      "arcana": "minor",
+      "number": 3,
+      "suit": "Pentacles",
+      "rank": "Three",
+      "upright": "Métier, trade, skilled labour; usually, how-ever, regarded as a card of nobility, aristocracy, renown, glory.",
+      "reversed": "Mediocrity, in work and otherwise, puerility, pettiness, weakness.",
+      "additional_upright": "If for a man, celebrity for his eldest son.",
+      "additional_reversed": "Depends on neighbouring cards."
+    },
+    {
+      "name": "Four of Pentacles",
+      "arcana": "minor",
+      "number": 4,
+      "suit": "Pentacles",
+      "rank": "Four",
+      "upright": "The surety of possessions, cleaving to that which one has, gift, legacy, inheritance.",
+      "reversed": "Suspense, delay, opposition.",
+      "additional_upright": "For a bachelor, pleasant news from a lady.",
+      "additional_reversed": "Observation, hindrances."
+    },
+    {
+      "name": "Five of Pentacles",
+      "arcana": "minor",
+      "number": 5,
+      "suit": "Pentacles",
+      "rank": "Five",
+      "upright": "The card foretells material trouble above all, whether in the form illustrated—that is, destitution—or otherwise. For some cartomancists, it is a card of love and lovers—wife, husband, friend, mistress; also concordance, affinities. These alternatives cannot be harmonized.",
+      "reversed": "Disorder, chaos, ruin, discord, profligacy.",
+      "additional_upright": "Conquest of fortune by reason.",
+      "additional_reversed": "Troubles in love."
+    },
+    {
+      "name": "Six of Pentacles",
+      "arcana": "minor",
+      "number": 6,
+      "suit": "Pentacles",
+      "rank": "Six",
+      "upright": "Presents, gifts, gratification; another account says attention, vigilance; now is the accepted time, present prosperity, etc.",
+      "reversed": "Desire, cupidity, envy, jealousy, illusion.",
+      "additional_upright": "The present must not be relied on.",
+      "additional_reversed": "A check on the Querent's ambition."
+    },
+    {
+      "name": "Seven of Pentacles",
+      "arcana": "minor",
+      "number": 7,
+      "suit": "Pentacles",
+      "rank": "Seven",
+      "upright": "These are exceedingly contradictory; in the main, it is a card of money, business, barter; but one reading gives altercation, quarrel—and another innocence, ingenuity, purgation.",
+      "reversed": "Cause for anxiety regarding money which it may be proposed to lend.",
+      "additional_upright": "Improved position for a lady's future husband.",
+      "additional_reversed": "Impatience, apprehension, suspicion."
+    },
+    {
+      "name": "Eight of Pentacles",
+      "arcana": "minor",
+      "number": 8,
+      "suit": "Pentacles",
+      "rank": "Eight",
+      "upright": "Work, employment, commission, craftsmanship, skill in craft and business, perhaps in the preparatory stage.",
+      "reversed": "Voided ambition, vanity, cupidity, exaction, usury. It may also signify the possession of skill, in the sense of the ingenious mind turned to cunning and intrigue.",
+      "additional_upright": "A young man in business who has relations with the Querent; a dark girl.",
+      "additional_reversed": "The Querent will be compromised in a matter of money-lending."
+    },
+    {
+      "name": "Nine of Pentacles",
+      "arcana": "minor",
+      "number": 9,
+      "suit": "Pentacles",
+      "rank": "Nine",
+      "upright": "Prudence, safety, success, accomplishment, certitude, discernment.",
+      "reversed": "Roguery, deception, voided project, bad faith.",
+      "additional_upright": "Prompt fulfilment of what is presaged by neighbouring cards.",
+      "additional_reversed": "Vain hopes."
+    },
+    {
+      "name": "Ten of Pentacles",
+      "arcana": "minor",
+      "number": 10,
+      "suit": "Pentacles",
+      "rank": "Ten",
+      "upright": "Gain, riches; family matters, archives, extraction, the abode of a family.",
+      "reversed": "Chance, fatality, loss, robbery, games of hazard; sometimes gift, dowry, pension.",
+      "additional_upright": "Represents house or dwelling, and derives its value from other cards.",
+      "additional_reversed": "An occasion which may be fortunate or otherwise."
+    },
+    {
+      "name": "Page of Pentacles",
+      "arcana": "minor",
+      "number": 11,
+      "suit": "Pentacles",
+      "rank": "Page",
+      "upright": "Application, study, scholarship, reflection; another reading says news, messages and the bringer thereof; also rule, management.",
+      "reversed": "Prodigality, dissipation, liberality. luxury; unfavourable news.",
+      "additional_upright": "A dark youth; a young officer or soldier; a child.",
+      "additional_reversed": "Sometimes degradation and sometimes pillage."
+    },
+    {
+      "name": "Knight of Pentacles",
+      "arcana": "minor",
+      "number": 12,
+      "suit": "Pentacles",
+      "rank": "Knight",
+      "upright": "Utility, serviceableness, interest, responsibility, rectitude—all on the normal and external plane.",
+      "reversed": "inertia, idleness, repose of that kind, stagnation; also placidity, discouragement, carelessness.",
+      "additional_upright": "An useful man; useful discoveries.",
+      "additional_reversed": "A brave man out of employment."
+    },
+    {
+      "name": "Queen of Pentacles",
+      "arcana": "minor",
+      "number": 13,
+      "suit": "Pentacles",
+      "rank": "Queen",
+      "upright": "Opulence, generosity, magnificence, security, liberty.",
+      "reversed": "Evil, suspicion, suspense, fear, mistrust.",
+      "additional_upright": "Dark woman; presents from a rich relative; rich and happy marriage for a young man.",
+      "additional_reversed": "An illness."
+    },
+    {
+      "name": "King of Pentacles",
+      "arcana": "minor",
+      "number": 14,
+      "suit": "Pentacles",
+      "rank": "King",
+      "upright": "Valour, realizing intelligence, business and normal intellectual aptitude, sometimes mathematical gifts and attainments of this kind; success in these paths.",
+      "reversed": "Vice, weakness, ugliness, perversity, corruption, peril.",
+      "additional_upright": "A rather dark man, a merchant, master, professor.",
+      "additional_reversed": "An old and vicious man."
+    }
+  ],
+  "recurrences": [
+    {
+      "rank": "King",
+      "count": 4,
+      "position": "upright",
+      "meaning": "great honour"
+    },
+    {
+      "rank": "King",
+      "count": 3,
+      "position": "upright",
+      "meaning": "consultation"
+    },
+    {
+      "rank": "King",
+      "count": 2,
+      "position": "upright",
+      "meaning": "minor counsel"
+    },
+    {
+      "rank": "Queen",
+      "count": 4,
+      "position": "upright",
+      "meaning": "great debate"
+    },
+    {
+      "rank": "Queen",
+      "count": 3,
+      "position": "upright",
+      "meaning": "deception by women"
+    },
+    {
+      "rank": "Queen",
+      "count": 2,
+      "position": "upright",
+      "meaning": "sincere friends"
+    },
+    {
+      "rank": "Knight",
+      "count": 4,
+      "position": "upright",
+      "meaning": "serious matters"
+    },
+    {
+      "rank": "Knight",
+      "count": 3,
+      "position": "upright",
+      "meaning": "lively debate"
+    },
+    {
+      "rank": "Knight",
+      "count": 2,
+      "position": "upright",
+      "meaning": "intimacy"
+    },
+    {
+      "rank": "Page",
+      "count": 4,
+      "position": "upright",
+      "meaning": "dangerous illness"
+    },
+    {
+      "rank": "Page",
+      "count": 3,
+      "position": "upright",
+      "meaning": "dispute"
+    },
+    {
+      "rank": "Page",
+      "count": 2,
+      "position": "upright",
+      "meaning": "disquiet"
+    },
+    {
+      "rank": "Ten",
+      "count": 4,
+      "position": "upright",
+      "meaning": "condemnation"
+    },
+    {
+      "rank": "Ten",
+      "count": 3,
+      "position": "upright",
+      "meaning": "new condition"
+    },
+    {
+      "rank": "Ten",
+      "count": 2,
+      "position": "upright",
+      "meaning": "change"
+    },
+    {
+      "rank": "Nine",
+      "count": 4,
+      "position": "upright",
+      "meaning": "a good friend"
+    },
+    {
+      "rank": "Nine",
+      "count": 3,
+      "position": "upright",
+      "meaning": "success"
+    },
+    {
+      "rank": "Nine",
+      "count": 2,
+      "position": "upright",
+      "meaning": "receipt"
+    },
+    {
+      "rank": "Eight",
+      "count": 4,
+      "position": "upright",
+      "meaning": "reverse"
+    },
+    {
+      "rank": "Eight",
+      "count": 3,
+      "position": "upright",
+      "meaning": "marriage"
+    },
+    {
+      "rank": "Eight",
+      "count": 2,
+      "position": "upright",
+      "meaning": "new knowledge"
+    },
+    {
+      "rank": "Seven",
+      "count": 4,
+      "position": "upright",
+      "meaning": "intrigue"
+    },
+    {
+      "rank": "Seven",
+      "count": 3,
+      "position": "upright",
+      "meaning": "infirmity"
+    },
+    {
+      "rank": "Seven",
+      "count": 2,
+      "position": "upright",
+      "meaning": "news"
+    },
+    {
+      "rank": "Six",
+      "count": 4,
+      "position": "upright",
+      "meaning": "abundance"
+    },
+    {
+      "rank": "Six",
+      "count": 3,
+      "position": "upright",
+      "meaning": "success"
+    },
+    {
+      "rank": "Six",
+      "count": 2,
+      "position": "upright",
+      "meaning": "irritability"
+    },
+    {
+      "rank": "Five",
+      "count": 4,
+      "position": "upright",
+      "meaning": "regularity"
+    },
+    {
+      "rank": "Five",
+      "count": 3,
+      "position": "upright",
+      "meaning": "determination"
+    },
+    {
+      "rank": "Five",
+      "count": 2,
+      "position": "upright",
+      "meaning": "vigils"
+    },
+    {
+      "rank": "Four",
+      "count": 4,
+      "position": "upright",
+      "meaning": "journey near at hand"
+    },
+    {
+      "rank": "Four",
+      "count": 3,
+      "position": "upright",
+      "meaning": "a subject of reflection"
+    },
+    {
+      "rank": "Four",
+      "count": 2,
+      "position": "upright",
+      "meaning": "insomnia"
+    },
+    {
+      "rank": "Three",
+      "count": 4,
+      "position": "upright",
+      "meaning": "progress"
+    },
+    {
+      "rank": "Three",
+      "count": 3,
+      "position": "upright",
+      "meaning": "unity"
+    },
+    {
+      "rank": "Three",
+      "count": 2,
+      "position": "upright",
+      "meaning": "calm"
+    },
+    {
+      "rank": "Two",
+      "count": 4,
+      "position": "upright",
+      "meaning": "contention"
+    },
+    {
+      "rank": "Two",
+      "count": 3,
+      "position": "upright",
+      "meaning": "security"
+    },
+    {
+      "rank": "Two",
+      "count": 2,
+      "position": "upright",
+      "meaning": "accord"
+    },
+    {
+      "rank": "Ace",
+      "count": 4,
+      "position": "upright",
+      "meaning": "favourable chance"
+    },
+    {
+      "rank": "Ace",
+      "count": 3,
+      "position": "upright",
+      "meaning": "small success"
+    },
+    {
+      "rank": "Ace",
+      "count": 2,
+      "position": "upright",
+      "meaning": "trickery"
+    },
+    {
+      "rank": "King",
+      "count": 4,
+      "position": "reversed",
+      "meaning": "celerity"
+    },
+    {
+      "rank": "King",
+      "count": 3,
+      "position": "reversed",
+      "meaning": "commerce"
+    },
+    {
+      "rank": "King",
+      "count": 2,
+      "position": "reversed",
+      "meaning": "projects"
+    },
+    {
+      "rank": "Queen",
+      "count": 4,
+      "position": "reversed",
+      "meaning": "bad company"
+    },
+    {
+      "rank": "Queen",
+      "count": 3,
+      "position": "reversed",
+      "meaning": "gluttony"
+    },
+    {
+      "rank": "Queen",
+      "count": 2,
+      "position": "reversed",
+      "meaning": "work"
+    },
+    {
+      "rank": "Knight",
+      "count": 4,
+      "position": "reversed",
+      "meaning": "alliance"
+    },
+    {
+      "rank": "Knight",
+      "count": 3,
+      "position": "reversed",
+      "meaning": "a duel, or personal encounter"
+    },
+    {
+      "rank": "Knight",
+      "count": 2,
+      "position": "reversed",
+      "meaning": "susceptibility"
+    },
+    {
+      "rank": "Page",
+      "count": 4,
+      "position": "reversed",
+      "meaning": "privation"
+    },
+    {
+      "rank": "Page",
+      "count": 3,
+      "position": "reversed",
+      "meaning": "idleness"
+    },
+    {
+      "rank": "Page",
+      "count": 2,
+      "position": "reversed",
+      "meaning": "society"
+    },
+    {
+      "rank": "Ten",
+      "count": 4,
+      "position": "reversed",
+      "meaning": "event, happening"
+    },
+    {
+      "rank": "Ten",
+      "count": 3,
+      "position": "reversed",
+      "meaning": "disappointment"
+    },
+    {
+      "rank": "Ten",
+      "count": 2,
+      "position": "reversed",
+      "meaning": "expectation justified"
+    },
+    {
+      "rank": "Nine",
+      "count": 4,
+      "position": "reversed",
+      "meaning": "usury"
+    },
+    {
+      "rank": "Nine",
+      "count": 3,
+      "position": "reversed",
+      "meaning": "imprudence"
+    },
+    {
+      "rank": "Nine",
+      "count": 2,
+      "position": "reversed",
+      "meaning": "a small profit"
+    },
+    {
+      "rank": "Eight",
+      "count": 4,
+      "position": "reversed",
+      "meaning": "error"
+    },
+    {
+      "rank": "Eight",
+      "count": 3,
+      "position": "reversed",
+      "meaning": "a spectacle"
+    },
+    {
+      "rank": "Eight",
+      "count": 2,
+      "position": "reversed",
+      "meaning": "misfortune"
+    },
+    {
+      "rank": "Seven",
+      "count": 4,
+      "position": "reversed",
+      "meaning": "quarrellers"
+    },
+    {
+      "rank": "Seven",
+      "count": 3,
+      "position": "reversed",
+      "meaning": "joy"
+    },
+    {
+      "rank": "Seven",
+      "count": 2,
+      "position": "reversed",
+      "meaning": "women of no repute"
+    },
+    {
+      "rank": "Six",
+      "count": 4,
+      "position": "reversed",
+      "meaning": "care"
+    },
+    {
+      "rank": "Six",
+      "count": 3,
+      "position": "reversed",
+      "meaning": "satisfaction"
+    },
+    {
+      "rank": "Six",
+      "count": 2,
+      "position": "reversed",
+      "meaning": "downfall"
+    },
+    {
+      "rank": "Five",
+      "count": 4,
+      "position": "reversed",
+      "meaning": "order"
+    },
+    {
+      "rank": "Five",
+      "count": 3,
+      "position": "reversed",
+      "meaning": "hesitation"
+    },
+    {
+      "rank": "Five",
+      "count": 2,
+      "position": "reversed",
+      "meaning": "reverse"
+    },
+    {
+      "rank": "Four",
+      "count": 4,
+      "position": "reversed",
+      "meaning": "walks abroad"
+    },
+    {
+      "rank": "Four",
+      "count": 3,
+      "position": "reversed",
+      "meaning": "disquiet"
+    },
+    {
+      "rank": "Four",
+      "count": 2,
+      "position": "reversed",
+      "meaning": "dispute"
+    },
+    {
+      "rank": "Three",
+      "count": 4,
+      "position": "reversed",
+      "meaning": "great success"
+    },
+    {
+      "rank": "Three",
+      "count": 3,
+      "position": "reversed",
+      "meaning": "serenity"
+    },
+    {
+      "rank": "Three",
+      "count": 2,
+      "position": "reversed",
+      "meaning": "safety"
+    },
+    {
+      "rank": "Two",
+      "count": 4,
+      "position": "reversed",
+      "meaning": "reconciliation"
+    },
+    {
+      "rank": "Two",
+      "count": 3,
+      "position": "reversed",
+      "meaning": "apprehension"
+    },
+    {
+      "rank": "Two",
+      "count": 2,
+      "position": "reversed",
+      "meaning": "mistrust"
+    },
+    {
+      "rank": "Ace",
+      "count": 4,
+      "position": "reversed",
+      "meaning": "dishonour"
+    },
+    {
+      "rank": "Ace",
+      "count": 3,
+      "position": "reversed",
+      "meaning": "debauchery"
+    },
+    {
+      "rank": "Ace",
+      "count": 2,
+      "position": "reversed",
+      "meaning": "enemies"
+    }
+  ],
+  "celtic_cross": [
+    {
+      "position": 1,
+      "name": "What covers him",
+      "text": "Turn up the top or First Card of the pack; cover the Significator with it, and say: This covers him. This card gives the influence which is affecting the person or matter of inquiry generally, the atmosphere of it in which the other currents work."
+    },
+    {
+      "position": 2,
+      "name": "What crosses him",
+      "text": "Turn up the Second Card and lay it across the First, saying: This crosses him. It shews the nature of the obstacles in the matter. If it is a favourable card, the opposing forces will not be serious, or it may indicate that something good in itself will not be productive of good in the particular connexion."
+    },
+    {
+      "position": 3,
+      "name": "What crowns him",
+      "text": "Turn up the Third Card; place it above the Significator, and say: This crowns him. It represents (a) the Querent's aim or ideal in the matter; (b) the best that can be achieved under the circumstances, but that which has not yet been made actual."
+    },
+    {
+      "position": 4,
+      "name": "What is beneath him",
+      "text": "Turn up the Fourth Card; place it below the Significator, and say: This is beneath him. It shews the foundation or basis of the matter, that which has already passed into actuality and which the Significator has made his own."
+    },
+    {
+      "position": 5,
+      "name": "What is behind him",
+      "text": "Turn up the Fifth Card; place it on the side of the Significator from which he is looking, and say: This is behind him. It gives the influence that is just passed, or is now passing away."
+    },
+    {
+      "position": 6,
+      "name": "What is before him",
+      "text": "Turn up the Sixth Card; place it on the side that the Significator is facing, and say: This is before him. It shews the influence that is coming into action and will operate in the near future."
+    },
+    {
+      "position": 7,
+      "name": "Himself",
+      "text": "The first of these, or the Seventh Card of the operation, signifies himself—that is, the Significator—whether person or thing—and shews its position or attitude in the circumstances."
+    },
+    {
+      "position": 8,
+      "name": "His house",
+      "text": "The Eighth Card signifies his house, that is, his environment and the tendencies at work therein which have an effect on the matter—for instance, his position in life, the influence of immediate friends, and so forth."
+    },
+    {
+      "position": 9,
+      "name": "His hopes or fears",
+      "text": "The Ninth Card gives his hopes or fears in the matter."
+    },
+    {
+      "position": 10,
+      "name": "What will come",
+      "text": "The Tenth is what will come, the final result, the culmination which is brought about by the influences shewn by the other cards that have been turned up in the divination."
+    }
+  ]
+}
