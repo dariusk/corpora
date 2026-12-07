@@ -36,6 +36,7 @@ This project is not meant to replace exhaustive APIs -- if you want nouns, and y
 We accept pull requests to this repository. Some guidelines:
 
  * BY SUBMITTING DATA AS A PULL REQUEST, YOU AGREE TO OUR APPLYING A [CC0](http://creativecommons.org/publicdomain/zero/1.0/) FREE CULTURE LICENSE TO THE DATA, MEANING THAT ANYONE CAN USE THE DATA FOR ANY REASON WITHOUT ATTRIBUTION IN PERPETUITY.
+ * We do not accept LLM-authored contributions. This repository was created in the spirit of people collecting and sharing things they found while out on a walk. Let's keep it that way. We trust you to be honest about your LLM usage, just like we trust you to be honest about your CC0 rights.
  * Please submit all data as JSON format in a file with a `.json` extension, and please [JSONLint](http://jsonlint.com/) your files before submitting -- also, thanks to [Matt Rothenberg](https://github.com/mroth) we have CI testing, which will jsonlint your pull request automatically. If you see a test failure notification in your PR after you submit, there's a problem with your JSON!
  * Keep individual files to about 1000 "things" maximum. Fewer than 1000 is fine, too.
  * If you'd like attribution, I'm happy to include your name in this Readme file. Just remember that nobody who uses this data is obligated to include attribution in their own projects.
