@@ -8673,7 +8673,7 @@
 	"imperative": ["recognise", "recognise", "recognise"]
 }, {
 	"infinitive": ["reach"],
-  participle: ['reached'],
+  "participle": ["reached"],
 	"gerund": ["reaching"],
 	"indicative": {
 		"present": ["reach", "reach", "reachs", "reach", "reach", "reach"],
